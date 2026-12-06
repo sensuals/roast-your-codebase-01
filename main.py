@@ -2,8 +2,8 @@ import os
 import sys
 
 ENTRY = (
-    "Our codebase has 4,000 TODO comments and one working feature: "
-    "the TODOs render in every color."
+    "Admin checks role == 'admin ' with a trailing space from a 2020 CSV import, "
+    "so real admins are locked out while one mistyped row approved March's $9,400 payroll."
 )
 
 
