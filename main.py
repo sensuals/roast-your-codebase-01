@@ -2,8 +2,9 @@ import os
 import sys
 
 ENTRY = (
-    "Admin checks role == 'admin ' with a trailing space from a 2020 CSV import, "
-    "so real admins are locked out while one mistyped row approved March's $9,400 payroll."
+    "Admin checks role == 'admin ' from a 2020 CSV import, so real admins are "
+    "locked out while Dimas, imported with the space, approved March's $9,400 "
+    "payroll and his own $600 bonus."
 )
 
 
